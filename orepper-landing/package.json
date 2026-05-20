@@ -26,7 +26,7 @@
     "eslint-config-next": "13.5.2",
     "framer-motion": "^10.16.4",
     "motion": "^12.12.1",
-    "next": "15.3.2",
+    "next": "15.3.8",
     "next-themes": "^0.2.1",
     "postcss": "8.4.30",
     "react": "19.1.0",
